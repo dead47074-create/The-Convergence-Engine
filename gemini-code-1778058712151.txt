@@ -1,0 +1,19 @@
+convergence-engine/
+├── backend/                  # Python API & AI Core
+│   ├── main.py               # FastAPI entry point
+│   ├── core/
+│   │   ├── character_codex.py  # Module A logic
+│   │   ├── scene_architect.py  # Module B logic
+│   │   ├── synthesizer.py      # Module C logic
+│   │   └── compositor.py       # Module D logic
+│   └── requirements.txt
+├── frontend/                 # React UI
+│   ├── src/
+│   │   ├── App.tsx           # Main workspace layout
+│   │   ├── components/
+│   │   │   ├── CodexPanel.tsx
+│   │   │   ├── SynthesizerPanel.tsx
+│   │   │   └── TimelineEditor.tsx
+│   │   └── styles/
+│   └── package.json
+└── project_files/            # Local cache and version control
